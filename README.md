@@ -4,6 +4,8 @@ I'm a Melbourne marketing strategist with 25 years in the game. These days I spe
 
 **My rule:** humanise first, automate second. The strategy stays human. The repetitive work goes to the robots.
 
+**Start here:** [Marketing Job Card](https://github.com/Small-Biz-Prompt-Shop/marketing-job-card), a free Claude skill that makes you answer six questions before AI writes your marketing.
+
 **Find me**
 
 - Small Biz Prompt Shop: [smallbizpromptshop.com.au](https://www.smallbizpromptshop.com.au)
